@@ -1,0 +1,10 @@
+<resources>
+    <color name="color0">#000000</color>
+    <color name="color1">#FF0000</color>
+    <color name="color2">#00FF00</color>
+    <color name="color3">#0000FF</color>
+    <color name="color4">#FFFF0000</color>
+    <color name="color5">#FF00FF</color>
+    <color name="color6">#00FFFF</color>
+    <color name="color7">#FFFFFF</color>
+</resources>
